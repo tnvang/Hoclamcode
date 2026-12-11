@@ -8,11 +8,11 @@ local player = Players.LocalPlayer
 local playerGui = player:WaitForChild("PlayerGui")
 
 local TOGGLE_KEY = Enum.KeyCode.RightControl
-local PREVIEW_MAX = 20000
+local PREVIEW_MAX = 200000
 local PAGE_SIZE = 16000
-local MAX_TABLE_DEPTH = 5
-local MAX_TABLE_KEYS = 60
-local SOURCE_MAX = 15000
+local MAX_TABLE_DEPTH = 50
+local MAX_TABLE_KEYS = 600
+local SOURCE_MAX = 150000
 local GUI_NAME = "ClientScannerV3Gui"
 
 local EX = {
