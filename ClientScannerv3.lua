@@ -11,9 +11,9 @@ local PlayerGui = LocalPlayer:WaitForChild("PlayerGui")
 local CONFIG = {
     GUI_NAME = "ClientScannerV4",
     FILE_PREFIX = "ClientScanner",
-    MAX_DEPTH = 80,
-    YIELD_EVERY = 500,
-    MAX_STRING = 1200,
+    MAX_DEPTH = 800,
+    YIELD_EVERY = 5000,
+    MAX_STRING = 12000,
     INCLUDE_DESCENDANTS = true,
     TOGGLE_KEY = Enum.KeyCode.RightControl,
 }
